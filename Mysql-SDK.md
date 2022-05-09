@@ -12,13 +12,13 @@
 # 使用方法
 
 ## 第零步：安装datagrandSDK
-临时方案:下载SDK源码，手动移动至python的site-package文件夹中   
+**临时方案**:下载SDK源码，手动移动至python的site-package文件夹中   
 或其他方式，将此源码作为本地python库，加入到项目Project中也可以
 ```
 wget http://datagrand.com/dowload/datagrandSDK.tar.gz
 tar -zxvf datagrandSDK.tar.gz -C /usr/lib/python3.6/site-packages
 ```
-目标方案：从pip源中直接下载 `(TODO:datagrandSDK发布至PyPi)`
+**目标方案**：从pip源中直接下载 `(TODO:datagrandSDK发布至PyPi)`
 ```
 pip3 install -U datagrandSDK
 ```
@@ -98,8 +98,8 @@ if __name__ == '__main__':
 
 补充说明：
     第一部分：此动作实际就一行代码即可，需事先确认mysql的配置文件
-            主要在“服务初始化”时执行，可将初始化的结果对象mysql_client塞入全局变量中
-            后续Service层或其他需要使用此client可从全局变量中快速获取
+             主要在“服务初始化”时执行，可将初始化的结果对象mysql_client塞入全局变量中
+             后续Service层或其他需要使用此client可从全局变量中快速获取
            
     第二部分：主要针对SDK提供常用工具类方法（增删改查）来对model对象（数据库单表数据）进行常用操作
              这个部分的代码主要在Service层多次出现，提供统一的一套工具函数来支撑不同service与model对象数据的常规操作
